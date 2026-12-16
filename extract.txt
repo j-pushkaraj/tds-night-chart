@@ -1,0 +1,16 @@
+# Automated Extraction Instructions & Script Summary
+
+1. Poll the GA6 night-chart status endpoint every 30 seconds until an active window opens.
+2. Open the interactive chart in headless Chrome via Playwright with:
+   - Canvas2D `fillText`/`strokeText` logging hook (captures canvas-rendered labels & tooltips)
+   - Network response capture for same-origin data payloads
+   - Chart library introspection (Chart.js, Highcharts, ECharts, Plotly, ApexCharts, D3 `__data__`, SVG DOM)
+   - Systematic SVG mark hover and canvas/chart pointer sweeps with DOM MutationObserver capture
+   - Full-page screenshot capture
+3. Synthesize the exact `assignment` ID and whole-dollar integer `values` map using Gemini with Python code execution.
+4. Sanitize all outputs to exclude credentials, tokens, sign-in links, and emails.
+5. Commit `report.json`, `README.md`, and `extract.txt` together to a public GitHub repository and submit the commit permalink.
+
+## Run Notes
+
+Extracted exact assignment ID from the page text and computed whole-dollar integer values from the inline chart point data buckets (where each bucket unit corresponds to $5,000 based on the y-axis scale).
