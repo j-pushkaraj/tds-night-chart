@@ -75,13 +75,13 @@ flowchart LR
     Sanitize["5. Sanitizer\n(Strip Tokens, Emails & Links)"]
     Artifacts[("Committed Artifacts\nreport.json / extract.txt / README.md")]
 
-    Poll -->|"Window Open"| Browser
+    Poll -->|Window Open| Browser
     Browser --> Parse
     Parse --> Decode
     Decode --> Verify
-    Verify -->|"Format Changed"| Fallback
+    Verify -->|Format Changed| Fallback
     Fallback --> Sanitize
-    Verify -->|"12/12 Exact Match"| Sanitize
+    Verify -->|12/12 Exact Match| Sanitize
     Sanitize --> Artifacts
 
     style Poll fill:#0f172a,stroke:#1e3a8a,stroke-width:2px,color:#f8fafc
