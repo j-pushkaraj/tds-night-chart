@@ -1,23 +1,27 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:090a0f,55:111827,100:1e293b&height=175&section=header&text=TDS%20Night%20Chart&fontSize=38&fontColor=f8fafc&fontAlignY=42&desc=Deterministic%20Bitmap%20Tooltip%20Revenue%20Extraction%20Report&descColor=94a3b8&descAlignY=66&descSize=15&animation=fadeIn" width="100%" alt="tds-night-chart Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1120,50:1e3a8a,100:f59e0b&height=210&section=header&text=TDS%20Night%20Chart&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Deterministic%20Bitmap%20Tooltip%20Revenue%20Extraction%20Report&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="tds-night-chart Banner" />
+  <p>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=FBBF24&center=true&vCenter=true&width=760&height=34&lines=Deterministic+5x7+Bitmap+PNG+Tooltip+Revenue+Decoding;Zero-OCR+Pixel-Exact+Verification+Cross-Checked+on+Y-Axis;Sanitized+Playwright+Automation+Audit+and+JSON+Report" alt="Animated Highlights" />
+  </p>
+
 
   <br />
 
   <!-- Tech Stack / Artifact Badges -->
   <p>
-    <img src="https://img.shields.io/badge/Assignment%20ID-0d882995a40a99090a7641bf-1E293B?logo=databricks&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Assignment ID" />
-    <img src="https://img.shields.io/badge/Playwright-Headless%20Chrome-1E293B?logo=playwright&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Playwright" />
-    <img src="https://img.shields.io/badge/Python-5x7%20Bitmap%20Decoder-1E293B?logo=python&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Python Bitmap Decoder" />
-    <img src="https://img.shields.io/badge/Data%20Points-12%20Verified-1E293B?logo=json&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="12 Data Points" />
-    <img src="https://img.shields.io/badge/Accuracy-Zero%20OCR%20Guesswork-1E293B?style=flat-square&labelColor=090A0F" alt="Zero OCR Guesswork" />
+    <img src="https://img.shields.io/badge/Assignment%20ID-0d882995a40a99090a7641bf-0B1120?style=for-the-badge&logo=databricks&logoColor=F59E0B" alt="Assignment ID" />
+    <img src="https://img.shields.io/badge/Playwright-Headless%20Chrome-1E3A8A?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
+    <img src="https://img.shields.io/badge/Python-5x7%20Bitmap%20Decoder-2563EB?style=for-the-badge&logo=python&logoColor=white" alt="Python Bitmap Decoder" />
+    <img src="https://img.shields.io/badge/Data%20Points-12%20Verified-F59E0B?style=for-the-badge&logo=json&logoColor=black" alt="12 Data Points" />
+    <img src="https://img.shields.io/badge/Accuracy-Zero%20OCR%20Guesswork-10B981?style=for-the-badge" alt="Zero OCR Guesswork" />
   </p>
 
   <!-- GitHub Dynamic Badges -->
   <p>
-    <img src="https://img.shields.io/github/stars/j-pushkaraj/tds-night-chart?logo=github&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="GitHub Stars" />
-    <img src="https://img.shields.io/github/forks/j-pushkaraj/tds-night-chart?logo=github&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="GitHub Forks" />
-    <img src="https://img.shields.io/github/repo-size/j-pushkaraj/tds-night-chart?style=flat-square&labelColor=090A0F&color=1E293B" alt="Repo Size" />
-    <img src="https://img.shields.io/github/last-commit/j-pushkaraj/tds-night-chart?style=flat-square&labelColor=090A0F&color=1E293B" alt="Last Commit" />
+    <img src="https://img.shields.io/github/stars/j-pushkaraj/tds-night-chart?style=for-the-badge&color=0b1120&logo=github" alt="GitHub Stars" />
+    <img src="https://img.shields.io/github/forks/j-pushkaraj/tds-night-chart?style=for-the-badge&color=1e3a8a&logo=github" alt="GitHub Forks" />
+    <img src="https://img.shields.io/github/repo-size/j-pushkaraj/tds-night-chart?style=for-the-badge&color=d97706" alt="Repo Size" />
+    <img src="https://img.shields.io/github/last-commit/j-pushkaraj/tds-night-chart?style=for-the-badge&color=f59e0b" alt="Last Commit" />
   </p>
 
   <!-- Quick Anchor Nav Bar -->
@@ -33,11 +37,11 @@
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="overview"></a>
-## Overview
+## 🌟 Overview
 
 **Night Chart Revenue Report (`tds-night-chart`)** is the verified data artifact and automated extraction documentation for **Assignment ID `0d882995a40a99090a7641bf`** (TDS GA6 Night Chart Challenge).
 
@@ -49,11 +53,11 @@ All **12 exact whole-dollar integer revenue values (`D01`–`D12`)** were determ
 - **Repository Artifacts:** `report.json`, `extract.txt`, `README.md`
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="features"></a>
-## Extraction Highlights
+## ✨ Extraction Highlights
 
 | Pillar | Detail |
 | :--- | :--- |
@@ -64,11 +68,11 @@ All **12 exact whole-dollar integer revenue values (`D01`–`D12`)** were determ
 | 🔒 **Strict Output Sanitization** | Strips all credentials, auth tokens, sign-in links, and emails before committing `report.json`, `extract.txt`, and `README.md`. |
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="architecture"></a>
-## Extraction Pipeline Architecture
+## 🏗️ Extraction Pipeline Architecture
 
 ```mermaid
 flowchart LR
@@ -90,36 +94,36 @@ flowchart LR
     Verify -->|12/12 Exact Match| Sanitize
     Sanitize --> Artifacts
 
-    style Poll fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
-    style Browser fill:#111827,stroke:#818cf8,stroke-width:1.5px,color:#f8fafc
-    style Parse fill:#1e293b,stroke:#94a3b8,stroke-width:1.5px,color:#f8fafc
-    style Decode fill:#0b1120,stroke:#38bdf8,stroke-width:1.5px,color:#f8fafc
-    style Verify fill:#171c2b,stroke:#a5b4fc,stroke-width:1.5px,color:#f8fafc
-    style Fallback fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
-    style Sanitize fill:#111827,stroke:#818cf8,stroke-width:1.5px,color:#f8fafc
-    style Artifacts fill:#1e293b,stroke:#94a3b8,stroke-width:1.5px,color:#f8fafc
+    style Poll fill:#0f172a,stroke:#1e3a8a,stroke-width:2px,color:#f8fafc
+    style Browser fill:#1e3a8a,stroke:#3b82f6,stroke-width:2px,color:#ffffff
+    style Parse fill:#eff6ff,stroke:#1e3a8a,stroke-width:2px,color:#0f172a
+    style Decode fill:#fef3c7,stroke:#f59e0b,stroke-width:2px,color:#78350f
+    style Verify fill:#fffbeb,stroke:#d97706,stroke-width:2px,color:#78350f
+    style Fallback fill:#f3e8ff,stroke:#7c3aed,stroke-width:2px,color:#3b0764
+    style Sanitize fill:#ecfdf5,stroke:#10b981,stroke-width:2px,color:#065f46
+    style Artifacts fill:#0b1120,stroke:#f59e0b,stroke-width:2px,color:#fef3c7
 ```
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="tech-stack"></a>
-## Methodology Stack
+## 🛠️ Methodology Stack
 
 | Layer | Technology | Purpose |
 | :--- | :--- | :--- |
-| **Browser Automation** | ![Playwright](https://img.shields.io/badge/Playwright-Headless%20Chrome-1E293B?logo=playwright&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Active-window page loading and DOM/Canvas/SVG/tooltip extraction |
-| **Deterministic Decoder** | ![Python](https://img.shields.io/badge/Python-5x7%20Bitmap%20PNG-1E293B?logo=python&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Base64 PNG decoding and exact integer glyph reconstruction |
-| **Fallback Verification** | ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-Multimodal%20Fallback-1E293B?logo=googlegemini&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Resilience fallback with vision + code execution if chart format changes |
-| **Artifact Format** | ![JSON](https://img.shields.io/badge/JSON-report.json-1E293B?logo=json&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) ![Markdown](https://img.shields.io/badge/Markdown-Audit%20Docs-1E293B?logo=markdown&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Machine-verifiable output schema and sanitized run provenance |
+| **Browser Automation** | ![Playwright](https://img.shields.io/badge/Playwright-Headless%20Chrome-1E3A8A?style=flat-square&logo=playwright&logoColor=white) | Active-window page loading and DOM/Canvas/SVG/tooltip extraction |
+| **Deterministic Decoder** | ![Python](https://img.shields.io/badge/Python-5x7%20Bitmap%20PNG-2563EB?style=flat-square&logo=python&logoColor=white) | Base64 PNG decoding and exact integer glyph reconstruction |
+| **Fallback Verification** | ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-Multimodal%20Fallback-4285F4?style=flat-square&logo=googlegemini&logoColor=white) | Resilience fallback with vision + code execution if chart format changes |
+| **Artifact Format** | ![JSON](https://img.shields.io/badge/JSON-report.json-F59E0B?style=flat-square&logo=json&logoColor=black) ![Markdown](https://img.shields.io/badge/Markdown-Audit%20Docs-0B1120?style=flat-square&logo=markdown&logoColor=white) | Machine-verifiable output schema and sanitized run provenance |
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="getting-started"></a>
-## Quick Inspection & Verification
+## 🚀 Quick Inspection & Verification
 
 Clone the repository and validate the integrity of `report.json` locally using Python:
 
@@ -139,11 +143,11 @@ print("Total: $%s | Min: $%s | Max: $%s" % (f"{sum(vals.values()):,}", f"{min(va
 ```
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="structure"></a>
-## Repository Structure
+## 📂 Repository Structure
 
 ```text
 tds-night-chart/
@@ -153,11 +157,11 @@ tds-night-chart/
 ```
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="extracted-data"></a>
-## Extracted Revenue Data (`report.json`)
+## 📊 Extracted Revenue Data (`report.json`)
 
 <details open>
 <summary><strong>Verified 12-Point Revenue Dataset (Assignment <code>0d882995a40a99090a7641bf</code>)</strong></summary>
@@ -182,17 +186,17 @@ tds-night-chart/
 </details>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
-## Author
+## 👤 Author
 
 <div align="center">
   <strong>Pushkaraj Joshi</strong><br />
   <a href="https://github.com/j-pushkaraj">
-    <img src="https://img.shields.io/badge/GitHub-j--pushkaraj-1E293B?logo=github&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Pushkaraj Joshi GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-j--pushkaraj-1e3a8a?style=for-the-badge&logo=github&logoColor=white" alt="Pushkaraj Joshi GitHub" />
   </a>
 
   <br /><br />
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/footer.svg" width="100%" alt="tds-night-chart Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1120,50:1e3a8a,100:f59e0b&height=110&section=footer" width="100%" alt="tds-night-chart Footer" />
 </div>
